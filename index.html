@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio_1</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container">
+        <section class="my-5 mx-1 p-4 bg-dark text-white rounded shadow">
+            <h2 class="text-center mb-4 text-success fw-bold">Torneo Smash Con 2026 </h2>
+                <form class="row g-5">
+                    <div class="col-12 col-md-6">
+                        <label class="form-label">Nombre del Jugador</label>
+                        <input type="text" class="form-control is-valid" required>
+                        <div class="valid-feedback">!Nombre disponible¡</div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <label class="form-label">Elegir Maín</label>
+                        <select class="form-select" required>
+                            <option>Mario</option>
+                            <option>Donkey Kong</option>
+                            <option>Link</option>
+                            <option>Samus/Dark Samus</option>
+                            <option>Yoshi</option>
+                            <option>Kirby</option>
+                            <option>Fox</option>
+                            <option>Pikachu</option>
+                            <option>Luigi</option>
+                            <option>Ness</option>
+                            <option>Capitan Falcon</option>
+                            <option>Jigglypuff</option>
+                            <option>Peach/Daisy</option>
+                            <option>Bowser</option>
+                            <option>Ice Climbers</option>
+                            <option>Sheik</option>
+                            <option>Zelda</option>
+                            <option>Dr Mario</option>
+                            <option>Pichu</option>
+                            <option>Falco</option>
+                            <option>Marth</option>
+                            <option>Lucina</option>
+                            <option>Young Link</option>
+                            <option>Ganondorf</option>
+                            <option>Newtwo</option>
+                            <option>Roy</option>
+                            <option>Chrom</option>
+                            <option>Mr Game and Watch</option>
+                            <option>Meta Knigth</option>
+                            <option>Pit</option>
+                            <option>Dark Pit</option>
+                            <option>Zero Sout Samus</option>
+                            <option>Wario</option>
+                            <option>Snake</option>
+                            <option>Ike</option>
+                            <option>Pokemon Trainer</option>
+                            <option>Diddy Kong</option>
+                            <option>Lucas</option>
+                            <option>Sonic</option>
+                            <option>King Dedede</option>
+                            <option>Olimar</option>
+                            <option>Lucario</option>
+                            <option>R.O.B</option>
+                            <option>Toon Link</option>
+                            <option>Wolf</option>
+                            <option>Villager</option>
+                            <option>Mega Man</option>
+                            <option>Wii Fit Trainer</option>
+                            <option>Rosalina and Luma</option>
+                            <option>Little Mac</option>
+                            <option>Greninja</option>
+                            <option>Palutena</option>
+                            <option>Pac Man</option>
+                            <option>Robin</option>
+                            <option>Shulk</option>
+                            <option>Bowser Jr</option>
+                            <option>Duck Hunt</option>
+                            <option>Ryu</option>
+                            <option>Ken</option>
+                            <option>Cloud</option>
+                            <option>Corrin</option>
+                            <option>Bayonetta</option>
+                            <option>Inkling</option>
+                            <option>Ridley</option>
+                            <option>Simon/Richter</option>
+                            <option>King K.Rool</option>
+                            <option>Isabelle</option>
+                            <option>Incineroar</option>
+                            <option>Joker</option>
+                            <option>Pirana Plant</option>
+                            <option>Hero</option>
+                            <option>Bajo and Kazooie</option>
+                            <option>Terry</option>
+                            <option>Byleth</option>
+                            <option>Min Min</option>
+                            <option>Steve/Alex</option>
+                            <option>Sephiroth</option>
+                            <option>Pyra/Mythra</option>
+                            <option>Kazuya</option>
+                            <option>Sora</option>
+                            <option>Mii(Brawler)</option>
+                            <option>Mii(Guner)</option>
+                            <option>Mii(Sword Figter)</option>
+                            <div class="invalid-feedback">Por favor, selecciona un personaje.</div>       
+                        </select>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <label class="form-label">Fecha de Nacimiento</label>
+                        <input type="date" class="form-control" required>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <label class="form-label">Foto del participante</label>
+                        <input type="file" class="form-control" accept="image">
+                    </div>
+                    <div class="col-12">
+                        <div class="form-check form-switch">
+                            <input type="checkbox" class="form-check-input" id="terminosCondiciones" required>
+                            <label for="terminosCondiciones" class="form-check-label">Aceptar los Terminos y condiciones del torneo de Smash Con 2026</label>
+                        </div>
+                        <div class="col-12 text-center mt-4">
+                            <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modalEnviar">
+                                Enviar
+                            </button>
+                        </div>
+                    </div>
+                </form>
+        </section>      
+    </div>
+    <div class="modal fade" id="modalEnviar" tabindex="-1" aria-labelledby="modalSalirLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white border-0">
+                    <h1 class="modal-title fs-5" id="modalSalirLabel"><i class="bi bi-box-arrow-left me-2"></i> Confirmación</h1>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body text-center py-4">
+                    <i class="bi bi-exclamation-circle text-warning" style="font-size: 3rem;"></i>
+                    <p class="mt-3 mb-0 fs-5 text-dark">¿Seguro que te quieres inscribir al Torneo?</p>
+                </div>
+                <div class="modal-footer border-0 justify-content-between">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="button" class="btn btn-success" onclick="window.location.reload()">Si</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js
+    "></script>
+</body>
+</html>
